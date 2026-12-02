@@ -1,0 +1,18 @@
+# Local OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.local
+
+# Local user data and manual exports
+/backups/
+/exports/
+lifehub-backup-*.json
